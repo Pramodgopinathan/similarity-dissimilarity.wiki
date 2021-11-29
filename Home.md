@@ -7,3 +7,10 @@ Below are the following method of measuring the distance between the objects
 ![](https://github.com/Pramodgopinathan/similarity-dissimilarity/blob/856ae39167d7dcd62a7ac4f68e77b4501e93cb1d/Euclidean_Distance.png)
 <p>**Example** - Car manufacturer company want to give the ads to the users who are interested in buying their product, so for this we have a dataset that contains multiple user's information through the social network. </p>
 Lets Estimated Salary and age consider for the independent variable and the purchased variable is dependent variable.
+<p>Ref: Python code in the repository</p>
+
+
+
+
+#Reference
+https://www.javatpoint.com/k-nearest-neighbor-algorithm-for-machine-learning
